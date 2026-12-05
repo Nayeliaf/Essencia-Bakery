@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Essencia Bakery — Cuéntanos qué te pareció</title>
+<meta name="description" content="Tu opinión sobre la prueba del pan de jamón y el ponche de Essencia Bakery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<main class="tarjeta">
+  <img class="logo" src="logo-essencia.png" alt="Essencia Bakery">
+  <p class="script">¡Gracias por probarlo!</p>
+  <h1>Cuéntanos qué te pareció</h1>
+  <p class="intro">Tu opinión es importante para nosotros, nos ayuda a <strong>mejorar</strong>.</p>
+
+  <form id="form-feedback" class="formulario" novalidate>
+    <label>¿Qué te pareció el pan de jamón?
+      <select id="f-pan" required>
+        <option value="">Elige una opción</option>
+        <option>¡Me encantó!</option>
+        <option>Muy bueno</option>
+        <option>Bueno</option>
+        <option>Regular</option>
+        <option>No me gustó</option>
+      </select>
+    </label>
+    <label>¿Qué te pareció el ponche?
+      <select id="f-ponche" required>
+        <option value="">Elige una opción</option>
+        <option>¡Me encantó!</option>
+        <option>Muy bueno</option>
+        <option>Bueno</option>
+        <option>Regular</option>
+        <option>No me gustó</option>
+      </select>
+    </label>
+    <label>¿Qué fue lo que más te gustó?
+      <textarea id="f-gusto" rows="2" placeholder="El sabor, la textura, el relleno…"></textarea>
+    </label>
+    <label>¿Algo que mejorarías?
+      <textarea id="f-mejora" rows="2" placeholder="Sé honesto/a, nos ayuda muchísimo"></textarea>
+    </label>
+    <label>¿Lo pedirías para tu cena navideña?
+      <select id="f-compra" required>
+        <option value="">Elige una opción</option>
+        <option>Sí, seguro</option>
+        <option>Probablemente sí</option>
+        <option>Todavía no lo sé</option>
+        <option>Probablemente no</option>
+      </select>
+    </label>
+    <p id="f-error" class="error oculto">Revisa los campos: falta algo por responder.</p>
+    <button class="boton" type="submit">Enviar mi opinión</button>
+  </form>
+
+  <div id="f-gracias" class="gracias oculto">
+    <p class="script">¡Mil gracias!</p>
+    <p>Tus respuestas quedaron registradas. Tu opinión vale oro para Essencia Bakery. 🎄</p>
+  </div>
+
+  <p class="pie">Essencia Bakery · Hecho con amor</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

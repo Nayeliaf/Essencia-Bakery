@@ -1,0 +1,130 @@
+/* Essencia Bakery — identidad: crema/beige + vinotinto/rojo, líneas orgánicas */
+:root{
+  --crema:#FBF3E4;
+  --crema-2:#F5E7CE;
+  --vinotinto:#7A1E2B;
+  --rojo:#A31621;
+  --dorado:#C9A227;
+  --texto:#3B2A20;
+  --blanco:#FFFDF8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Poppins',system-ui,sans-serif;
+  color:var(--texto);
+  background:
+    radial-gradient(ellipse 90% 40% at 110% -5%, rgba(163,22,33,.16), transparent 60%),
+    radial-gradient(ellipse 80% 35% at -10% 105%, rgba(201,162,39,.18), transparent 60%),
+    var(--crema-2);
+  min-height:100vh;
+  display:flex;justify-content:center;
+  padding:18px 14px 30px;
+}
+.tarjeta{
+  background:
+    radial-gradient(ellipse 70% 22% at 100% 0%, rgba(122,30,43,.07), transparent 60%),
+    radial-gradient(ellipse 70% 22% at 0% 100%, rgba(201,162,39,.10), transparent 60%),
+    var(--blanco);
+  border:1px solid rgba(122,30,43,.18);
+  border-radius:28px;
+  box-shadow:0 12px 34px rgba(59,42,32,.16);
+  max-width:520px;width:100%;
+  padding:30px 24px 22px;
+  text-align:center;
+}
+.logo{width:118px;height:auto}
+.marca{letter-spacing:.34em;font-size:.72rem;font-weight:600;color:var(--vinotinto);margin-top:6px}
+.script{
+  font-family:'Fraunces',serif;font-style:italic;font-weight:500;
+  color:var(--rojo);font-size:1.55rem;margin-top:14px;
+}
+h1{
+  font-family:'Fraunces',serif;font-weight:700;color:var(--vinotinto);
+  font-size:1.62rem;line-height:1.22;margin-top:6px;
+}
+h2{font-family:'Fraunces',serif;color:var(--vinotinto);font-size:1.25rem;margin-bottom:12px}
+.intro{margin-top:12px;font-size:.96rem;line-height:1.55}
+.cupos{
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  background:linear-gradient(135deg,var(--vinotinto),var(--rojo));
+  color:#FFF6E8;border-radius:20px;padding:14px 18px;margin:20px 0 6px;
+}
+.cupos-num{font-family:'Fraunces',serif;font-size:3rem;font-weight:700;line-height:1;color:var(--dorado)}
+.cupos-txt{text-align:left;font-weight:600;font-size:1.02rem;line-height:1.3}
+.cupos-txt small{font-weight:400;font-size:.8rem;opacity:.9}
+.incluye{list-style:none;text-align:left;margin:16px auto 4px;max-width:400px}
+.incluye li{padding:7px 0;font-size:.94rem;line-height:1.45;border-bottom:1px dashed rgba(122,30,43,.16)}
+.incluye li:last-child{border-bottom:none}
+.boton{
+  display:block;width:100%;margin-top:20px;
+  background:linear-gradient(135deg,var(--rojo),var(--vinotinto));
+  color:#FFF6E8;border:none;border-radius:999px;
+  font-family:'Poppins',sans-serif;font-weight:700;font-size:1.05rem;
+  padding:15px 20px;cursor:pointer;
+  box-shadow:0 8px 20px rgba(163,22,33,.30);
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.boton:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(163,22,33,.36)}
+.formulario{text-align:left;margin-top:22px}
+.formulario label{display:block;font-weight:600;font-size:.9rem;color:var(--vinotinto);margin-bottom:14px}
+.formulario input,.formulario textarea,.formulario select{
+  display:block;width:100%;margin-top:6px;
+  font-family:'Poppins',sans-serif;font-size:.95rem;font-weight:400;color:var(--texto);
+  background:var(--crema);border:1px solid rgba(122,30,43,.28);border-radius:14px;
+  padding:11px 13px;
+}
+.formulario input:focus,.formulario textarea:focus,.formulario select:focus{
+  outline:2px solid var(--dorado);outline-offset:1px;
+}
+.nota{font-size:.82rem;line-height:1.5;margin:-4px 0 14px;color:#6B5138}
+.error{
+  background:#FDECEC;color:#8F1D1D;border:1px solid #E5A3A3;border-radius:12px;
+  font-size:.85rem;padding:10px 12px;margin-bottom:6px;
+}
+.gracias{
+  margin-top:22px;background:var(--crema);border:1px dashed var(--dorado);
+  border-radius:20px;padding:18px 16px 8px;
+}
+.gracias p{font-size:.95rem;line-height:1.55;margin-bottom:12px}
+.gracias .script{margin-top:0}
+.pie{margin-top:24px;font-size:.75rem;color:#9A7F63;letter-spacing:.06em}
+.oculto{display:none}
+@media (max-width:380px){
+  h1{font-size:1.42rem}
+  .cupos-num{font-size:2.5rem}
+}
+
+.apertura{margin:18px 0;padding:16px;border:1px dashed rgba(122,30,43,.35);border-radius:14px;background:rgba(201,162,39,.10);text-align:center}
+.apertura-titulo{font-weight:700;color:var(--vinotinto);margin-bottom:6px}
+.apertura .cuenta{font-weight:700;font-size:1.05rem;color:var(--vinotinto);margin-top:6px;letter-spacing:.02em}
+.boton:disabled{opacity:.45;cursor:not-allowed;filter:grayscale(.3)}
+
+.agotado{margin-top:22px;background:linear-gradient(180deg,var(--crema),#FFF9EC);border:1.5px dashed var(--dorado);border-radius:22px;padding:24px 20px 12px;box-shadow:0 8px 22px rgba(201,162,39,.16)}
+.agotado p{font-size:.97rem;line-height:1.6;margin-bottom:12px}
+.agotado .script{margin-top:0;font-size:1.8rem}
+.agotado-icono{font-size:1.25rem;letter-spacing:.3em;margin-bottom:14px}
+.agotado-firma{font-family:'Fraunces',serif;font-style:italic;color:var(--vinotinto);font-size:1rem}
+.agotado-firma span{font-style:normal;font-weight:700;letter-spacing:.14em;font-size:.85rem}
+
+/* ===== Responsive: la mayoría abre desde el teléfono ===== */
+img{max-width:100%}
+@media (max-width:480px){
+  body{padding:12px 10px 24px}
+  .tarjeta{padding:24px 16px 18px;border-radius:22px}
+  .logo{width:96px}
+  .marca{letter-spacing:.22em;font-size:.68rem}
+  .script{font-size:1.35rem}
+  h1{font-size:1.38rem}
+  h2{font-size:1.15rem}
+  .cupos{gap:10px;padding:12px 12px}
+  .cupos-num{font-size:2.4rem}
+  .cupos-txt{font-size:.95rem}
+  .boton{font-size:1rem;padding:14px 12px}
+  /* 16px en los campos: evita el zoom automático de iPhone al tocar */
+  .formulario input,.formulario textarea,.formulario select{font-size:16px;padding:12px}
+  .apertura{padding:14px 10px}
+  .agotado{padding:20px 14px 8px}
+  .agotado .script{font-size:1.55rem}
+  .agotado-icono{letter-spacing:.18em}
+  .gracias{padding:16px 12px 6px}
+}

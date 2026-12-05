@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Essencia Bakery — Reserva tu prueba navideña</title>
+<meta name="description" content="Solo 8 cupos: reserva la prueba del pan de jamón y el ponche de Essencia Bakery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<main class="tarjeta">
+  <img class="logo" src="logo-essencia.png" alt="Essencia Bakery">
+  <p class="script">¡Llegó la Navidad!</p>
+  <h1>Prueba nuestro Pan de Jamón Especial y Ponche Crema.</h1>
+  <p class="intro">Queremos que seas de los primeros en probarlos. Abrimos una degustación especial, <strong>totalmente gratis</strong>, para nuestros seguidores:</p>
+
+  <div class="cupos" id="cupos-box">
+    <span class="cupos-num" id="cupos-num">8</span>
+    <span class="cupos-txt">cupos disponibles<br><small>¡Solo para los más rápidos!</small></span>
+  </div>
+
+  <div id="agotado" class="agotado oculto">
+    <p class="script">¡Gracias por participar!</p>
+    <p class="agotado-icono">🎄 ✨ 🎄</p>
+    <p>Con mucho cariño te contamos que <strong>los 8 cupos de esta degustación volaron</strong> y ya no quedan pruebas disponibles.</p>
+    <p>Gracias por tanto amor y por estar tan pendiente de Essencia. Esto apenas comienza: muy pronto vendrán nuevas dinámicas y sorpresas navideñas.</p>
+    <p>Síguenos en Instagram para que no te pierdas la próxima. 💛</p>
+    <p class="agotado-firma">Con amor,<br><span>Essencia Bakery</span></p>
+  </div>
+
+  <ul class="incluye" id="incluye">
+    <li>🥖 Una porción de nuestro <strong>Pan de Jamón Especial</strong>.</li>
+    <li>🥛 Un vaso de nuestro <strong>Ponche Crema</strong>.</li>
+    <li>🛵 Delivery <strong>solo hasta el casco central</strong></li>
+  </ul>
+
+  <div id="apertura" class="apertura oculto">
+    <p class="apertura-titulo">⏰ Las reservas aún no abren</p>
+    <p>Se habilitan el <strong id="apertura-fecha"></strong></p>
+    <p class="cuenta" id="cuenta-regresiva"></p>
+  </div>
+
+  <button id="btn-reservar" class="boton" type="button">Reservar mi prueba</button>
+
+  <form id="form-reserva" class="formulario oculto" novalidate>
+    <h2>Datos para tu reserva</h2>
+    <label>Nombre y apellido
+      <input type="text" id="nombre" name="nombre" autocomplete="name" required placeholder="Ej.: María Pérez">
+    </label>
+    <label>Teléfono
+      <input type="tel" id="telefono" name="telefono" autocomplete="tel" required placeholder="Ej.: 0414 123 4567">
+    </label>
+    <label>Dirección de entrega
+      <textarea id="direccion" name="direccion" rows="2" required placeholder="Calle, edificio/casa, punto de referencia"></textarea>
+    </label>
+    <p class="nota">📍 El delivery de esta dinámica cubre <strong>solo hasta el casco central</strong>.</p>
+    <label>Correo electrónico
+      <input type="email" id="correo" name="correo" autocomplete="email" required placeholder="Ej.: maria@correo.com">
+    </label>
+    <p class="nota">A ese correo te enviaremos después el enlace para contarnos qué te pareció la prueba.</p>
+    <p id="error" class="error oculto">Revisa los campos: falta algo o hay un dato incompleto.</p>
+    <button class="boton" type="submit">Confirmar reserva</button>
+  </form>
+
+  <div id="gracias" class="gracias oculto">
+    <p class="script">¡Reserva recibida!</p>
+    <p>Tu cupo quedó apartado y registrado. Te contactaremos para coordinar la entrega de tu prueba, y a tu correo te llegará el enlace para contarnos qué te pareció. 🎄</p>
+  </div>
+
+  <p class="pie">Essencia Bakery · Hecho con amor en casa</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
