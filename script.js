@@ -10,7 +10,7 @@ const URL_APPS_SCRIPT = "https://script.google.com/macros/s/AKfycbwasJW-sq7WGFoV
 //  Déjala VACÍA ("") si quieres las reservas abiertas desde ya.
 //  Pon la MISMA fecha en apps-script.gs, en FECHA_APERTURA.
 // ============================================================
-const APERTURA_ISO = "2026-12-05T16:00:00-04:00";
+const APERTURA_ISO = "2026-12-05T18:00:00-04:00";
 // ============================================================
 // ============================================================
 
