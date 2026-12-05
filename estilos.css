@@ -97,6 +97,11 @@ h2{font-family:'Fraunces',serif;color:var(--vinotinto);font-size:1.25rem;margin-
 .apertura{margin:18px 0;padding:16px;border:1px dashed rgba(122,30,43,.35);border-radius:14px;background:rgba(201,162,39,.10);text-align:center}
 .apertura-titulo{font-weight:700;color:var(--vinotinto);margin-bottom:6px}
 .apertura .cuenta{font-weight:700;font-size:1.05rem;color:var(--vinotinto);margin-top:6px;letter-spacing:.02em}
+.cd-boxes{display:flex;justify-content:center;align-items:stretch;gap:8px;margin:14px 0 4px}
+.cd-box{background:var(--vinotinto);border-radius:14px;min-width:78px;padding:10px 6px 8px;text-align:center;box-shadow:0 6px 16px rgba(122,30,43,.25)}
+.cd-box span{display:block;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:2rem;line-height:1;color:#FFF6E8}
+.cd-box small{display:block;margin-top:5px;font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--dorado)}
+.cd-sep{align-self:center;font-family:Georgia,serif;font-weight:700;font-size:1.6rem;color:var(--vinotinto)}
 .boton:disabled{opacity:.45;cursor:not-allowed;filter:grayscale(.3)}
 
 .agotado{margin-top:22px;background:linear-gradient(180deg,var(--crema),#FFF9EC);border:1.5px dashed var(--dorado);border-radius:22px;padding:24px 20px 12px;box-shadow:0 8px 22px rgba(201,162,39,.16)}
@@ -123,6 +128,8 @@ img{max-width:100%}
   /* 16px en los campos: evita el zoom automático de iPhone al tocar */
   .formulario input,.formulario textarea,.formulario select{font-size:16px;padding:12px}
   .apertura{padding:14px 10px}
+  .cd-box{min-width:64px}
+  .cd-box span{font-size:1.6rem}
   .agotado{padding:20px 14px 8px}
   .agotado .script{font-size:1.55rem}
   .agotado-icono{letter-spacing:.18em}

@@ -10,7 +10,7 @@ const URL_APPS_SCRIPT = "https://script.google.com/macros/s/AKfycbwasJW-sq7WGFoV
 //  Déjala VACÍA ("") si quieres las reservas abiertas desde ya.
 //  Pon la MISMA fecha en apps-script.gs, en FECHA_APERTURA.
 // ============================================================
-const APERTURA_ISO = "";
+const APERTURA_ISO = "2026-12-05T16:00:00-04:00";
 // ============================================================
 // ============================================================
 
@@ -73,9 +73,13 @@ if (btnReservar) {
     const h = Math.floor((falta % 86400000) / 3600000);
     const m = Math.floor((falta % 3600000) / 60000);
     const s = Math.floor((falta % 60000) / 1000);
-    cuentaRegresiva.textContent =
-      "Faltan " + (d > 0 ? d + "d " : "") +
-      String(h).padStart(2, "0") + ":" + String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+    const cdH = document.getElementById("cd-h");
+    const cdM = document.getElementById("cd-m");
+    const cdS = document.getElementById("cd-s");
+    if (cdH) cdH.textContent = String(h + d * 24).padStart(2, "0");
+    if (cdM) cdM.textContent = String(m).padStart(2, "0");
+    if (cdS) cdS.textContent = String(s).padStart(2, "0");
+    cuentaRegresiva.textContent = d > 0 ? "Faltan " + d + (d === 1 ? " día" : " días") : "";
     return false;
   }
 
